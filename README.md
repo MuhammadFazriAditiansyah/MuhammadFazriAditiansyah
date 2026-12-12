@@ -1,96 +1,108 @@
 
 
-\<div align="center">
+<!-- HEADER BANNER -->
+<div align="center">
 
-# 👋 Hi, I'm Muhammad Fazri Adityansyah
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=Muhammad%20Fazri%20Adityansyah&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn)
 
-### 💻 Junior Full Stack Developer
+# Hi there, I'm Fazri 👋
 
-Building modern web applications with clean code, responsive interfaces, and reliable backend systems.
+### Junior Full Stack Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Laravel+%7C+React+%7C+TypeScript;Turning+Ideas+Into+Web+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=F75C7E\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Web+Developer;Laravel+%7C+React+%7C+TypeScript;Turning+Ideas+Into+Web+Applications)" alt="Typing SVG" />
+*Building digital experiences through clean code and creative solutions.*
 
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=MuhammadFazriAditiansyah&color=2563EB&style=flat-square&label=PROFILE+VIEWS)
 
----
-
-## 🚀 About Me
-
-- 💻 Junior Full Stack Developer passionate about web development
-- 🌱 Currently improving my skills in React, TypeScript, and Laravel
-- ⚙️ Experienced in building dashboards, web applications, and REST APIs
-- 🎯 Focused on writing clean, maintainable, and efficient code
-- 📍 Indonesia
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-\<div align="center">
+I'm a Junior Full Stack Developer from Indonesia who enjoys building modern web applications and solving real-world problems through technology.
 
-### Frontend
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite)" />
-
-### Backend
-
-\<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs](https://skillicons.dev/icons?i=php,laravel,nodejs)" />
-
-### Database
-
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-
-### Tools & Development
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,bun,npm,postman](https://skillicons.dev/icons?i=git,github,vscode,bun,npm,postman)" />
-
-\</div>
+- 💻 Focused on Full Stack Web Development.
+- ⚡ Experienced with Laravel, React, and TypeScript.
+- 🗄️ Working with relational databases and REST APIs.
+- 🎯 Interested in clean code, scalable applications, and user-friendly interfaces.
+- 🌱 Always learning and exploring new technologies.
 
 ---
 
-## 💼 Featured Projects
+## 🧰 Tech Stack & Tools
 
-| Project                     | Description                                      | Tech Stack        |
-| --------------------------- | ------------------------------------------------ | ----------------- |
-| School Dashboard            | Dashboard application for school management      | React, TypeScript |
-| School Management System    | Web-based school management system               | Laravel, MySQL    |
-| Inventory Management System | Inventory and maintenance management application | Laravel, MySQL    |
+<div align="center">
 
----
+**Frontend Development**
 
-## 📊 GitHub Analytics
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite&theme=dark)
 
-\<div align="center">
+**Backend Development**
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MuhammadFazriAditiansyah&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MuhammadFazriAditiansyah\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+![Backend](https://skillicons.dev/icons?i=php,laravel,nodejs&theme=dark)
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadFazriAditiansyah&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadFazriAditiansyah\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+**Database**
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=MuhammadFazriAditiansyah&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=MuhammadFazriAditiansyah\&theme=tokyonight\&hide_border=true)" />
+![Database](https://skillicons.dev/icons?i=mysql&theme=dark)
 
-\</div>
+**Tools & Workflow**
 
----
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,bun,npm,postman&theme=dark)
 
-## 🌐 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://github.com/MuhammadFazriAditiansyah](https://github.com/MuhammadFazriAditiansyah)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## 🚀 Featured Projects
 
-### ✨ Let's build something awesome!
+### 🏫 School Dashboard
+Dashboard interface for school management and administrative workflows.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:243B55\&height=120\&section=footer)" />
+**Tech:** React · TypeScript · Tailwind CSS
 
-\</div>
+### 📚 School Management System
+Web-based application for managing school data and administrative processes.
+
+**Tech:** Laravel · PHP · MySQL
+
+### 📦 Inventory Management System
+Application for managing inventory data and maintenance workflows.
+
+**Tech:** Laravel · PHP · MySQL
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MuhammadFazriAditiansyah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadFazriAditiansyah&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=MuhammadFazriAditiansyah&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadFazriAditiansyah)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Turning ideas into functional digital experiences."
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=120&section=footer)
+
+</div>
 
